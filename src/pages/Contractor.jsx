@@ -45,6 +45,7 @@ function calcTakeHome(dayRate, daysPerWeek, weeksWorked, ir35, studentLoan, expe
   const salaryTax = 0; // Below personal allowance
   const salaryNI = 0;
 
+  
   // Dividend tax
   const taxableDividends = Math.max(dividends - TAX_CONFIG.divAllowance, 0);
   const totalIncome = salary + dividends;

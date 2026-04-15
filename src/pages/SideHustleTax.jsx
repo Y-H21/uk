@@ -47,6 +47,7 @@ function calcSideHustleTax(employment, sideIncome, expenses) {
     }
   }
 
+  
   const class2NI = taxableProfit > 12570 ? 179.40 : 0;
   const totalTax = tax + ni + class2NI;
   const takeHome = sideIncome - expenses - totalTax;

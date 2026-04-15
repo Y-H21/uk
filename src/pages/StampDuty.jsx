@@ -14,6 +14,7 @@ const RATES_ADDITIONAL = [
   { min: 1500000, max: Infinity, rate: 0.17 },
 ];
 
+
 const RATES_FTB = [
   { min: 0, max: 425000, rate: 0 },
   { min: 425000, max: 625000, rate: 0.05 },

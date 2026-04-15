@@ -8,6 +8,7 @@ import Contractor from "./pages/Contractor";
 import RentalYield from "./pages/RentalYield";
 import SideHustleTax from "./pages/SideHustleTax";
 
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <BrowserRouter>

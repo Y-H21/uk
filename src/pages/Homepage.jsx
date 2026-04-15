@@ -52,6 +52,7 @@ const UPCOMING = [
   "VAT Threshold Calculator",
 ];
 
+
 function useInView() {
   const ref = useRef(null);
   const [visible, setVisible] = useState(false);

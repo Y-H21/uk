@@ -12,6 +12,7 @@ export default function RentalYieldCalc() {
   const [insurance, setInsurance] = useState("30");
   const [void_, setVoid] = useState("4");
 
+  
   const p = parseFloat(price.replace(/,/g, "")) || 0;
   const r = parseFloat(rent.replace(/,/g, "")) || 0;
   const m = parseFloat(mortgage.replace(/,/g, "")) || 0;
